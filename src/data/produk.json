@@ -1,0 +1,16 @@
+[
+  {
+    "id": "p001",
+    "name": "Kemeja Formal Putih",
+    "slug": "kemeja-formal-putih",
+    "category": "formal",
+    "group": "formal-basic",
+    "price": null,
+    "description": "Kemeja formal premium dengan bahan katun berkualitas tinggi.",
+    "images": ["formal-putih-1.jpg", "formal-putih-2.jpg"],
+    "sizes": ["S", "M", "L", "XL"],
+    "rating": 5,
+    "tagline": "Best Seller",
+    "note": "Ukuran khusus hubungi admin"
+  }
+]

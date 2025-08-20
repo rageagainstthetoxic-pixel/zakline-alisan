@@ -1,0 +1,12 @@
+# Dependency
+node_modules/
+
+# Build hasil akhir
+dist/
+
+# Log & config lokal
+*.log
+.env
+
+# Mac / OS files
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "name": "zakline-alisan",
+  "version": "1.0.0",
+  "description": "Website katalog ZakLine X Alisan - ideal, editable, efektif.",
+  "main": "src/build.js",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "clean": "rm -rf public/* && mkdir -p public/assets",
+    "dev": "npm run build && npx serve public"
+  },
+  "keywords": [
+    "ZakLine",
+    "Alisan",
+    "kemeja",
+    "fashion",
+    "catalog",
+    "static-site"
+  ],
+  "author": "Zak",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^11.1.0"
+  },
+  "devDependencies": {}
+}
